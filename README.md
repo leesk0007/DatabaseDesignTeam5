@@ -1,11 +1,46 @@
+# 한성대학교 학습 관리 시스템 (Calendar Scheduling App)
 
-  # Calendar Scheduling App
+이 프로젝트는 한성대학교 학습 관리 시스템을 위한 캘린더 스케줄링 웹 애플리케이션입니다.
 
-  This is a code bundle for Calendar Scheduling App. The original project is available at https://www.figma.com/design/nzwqeKL8vXDEgqGmcJNZLi/Calendar-Scheduling-App.
+## 🚀 시작하기 (Getting Started)
 
-  ## Running the code
+프로젝트를 실행하기 위해 아래의 순서를 따라주세요.
 
-  Run `npm i` to install the dependencies.
+### 1. 사전 요구사항 (Prerequisites)
+이 프로젝트를 실행하려면 **Node.js**가 설치되어 있어야 합니다.
+터미널에서 아래 명령어로 설치 여부를 확인할 수 있습니다.
+```bash
+node -v
+npm -v
+```
 
-  Run `npm run dev` to start the development server.
-  
+### 2. 패키지 설치 (Installation)
+프로젝트 실행에 필요한 라이브러리(패키지)들을 설치합니다. 터미널에서 프로젝트 폴더로 이동한 후 아래 명령어를 입력하세요.
+```bash
+npm install
+```
+
+### 3. 개발 서버 실행 (Run Dev Server)
+설치가 완료되면 개발 서버를 실행합니다.
+```bash
+npm run dev
+```
+명령어를 실행하면 터미널에 다음과 같은 주소가 나타납니다 (예: `http://localhost:5173`).
+해당 주소를 웹 브라우저(Chrome, Edge 등)에 입력하여 접속하세요.
+
+### 4. 빌드 (Build)
+배포를 위해 프로젝트를 빌드하려면 아래 명령어를 사용합니다. `dist` 폴더에 결과물이 생성됩니다.
+```bash
+npm run build
+```
+
+## 🛠️ 주요 기능
+- **월간/주간 캘린더**: 일정 확인 및 관리
+- **강의/과제/개인/팀플 구분**: 카테고리별 색상 구분 및 필터링
+- **마감임박 알림**: Coming Up 섹션을 통한 마감일정 관리
+- **팀 프로젝트 전용 뷰**: 별도의 팀 프로젝트 관리 페이지
+
+## 📁 프로젝트 구조
+- `src/components`: 주요 UI 컴포넌트
+- `src/data`: 더미 데이터 (강의, 과제, 일정 등)
+- `public/data`: PDF 등 정적 파일 리소스
